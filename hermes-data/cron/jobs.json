@@ -20,15 +20,15 @@
       "schedule_display": "0 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 84
+        "completed": 85
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-05-27T09:32:53.780748+08:00",
-      "next_run_at": "2026-12-03T12:00:00+08:00",
-      "last_run_at": "2026-12-02T12:00:30.945774+08:00",
+      "next_run_at": "2026-12-04T12:00:00+08:00",
+      "last_run_at": "2026-12-03T17:52:08.574443+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -43,10 +43,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T12:00:00+08:00",
-        "dispatched_at": "2026-12-02T12:00:29.348858+08:00",
-        "lateness_seconds": 29.3,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-03T12:00:00+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 21123.3,
+        "kind": "catch_up"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -130,15 +130,15 @@
       "schedule_display": "every 2m",
       "repeat": {
         "times": null,
-        "completed": 24238
+        "completed": 24253
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-05-29T09:19:50.549500+08:00",
-      "next_run_at": "2026-12-03T08:32:24.717363+08:00",
-      "last_run_at": "2026-12-03T08:30:24.717363+08:00",
+      "next_run_at": "2026-12-03T17:54:06.078134+08:00",
+      "last_run_at": "2026-12-03T17:52:06.078134+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -148,9 +148,9 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:58:27.492727+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48711.9,
+        "scheduled_at": "2026-12-03T09:14:19.830387+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 31063.5,
         "kind": "catch_up"
       },
       "fire_claim": null,
@@ -180,15 +180,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 12121
+        "completed": 12129
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-02T09:50:40.645932+08:00",
-      "next_run_at": "2026-12-03T08:35:26.130085+08:00",
-      "last_run_at": "2026-12-03T08:30:26.130085+08:00",
+      "next_run_at": "2026-12-03T17:57:07.046513+08:00",
+      "last_run_at": "2026-12-03T17:52:07.046513+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -198,9 +198,9 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:58:27.653534+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48711.8,
+        "scheduled_at": "2026-12-03T09:17:19.925110+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 30883.4,
         "kind": "catch_up"
       },
       "fire_claim": null,
@@ -230,15 +230,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 11685
+        "completed": 11693
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-02T22:55:22.564303+08:00",
-      "next_run_at": "2026-12-03T08:35:25.338215+08:00",
-      "last_run_at": "2026-12-03T08:30:25.338215+08:00",
+      "next_run_at": "2026-12-03T17:57:06.534804+08:00",
+      "last_run_at": "2026-12-03T17:52:06.534804+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -255,9 +255,9 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:58:27.868733+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48711.6,
+        "scheduled_at": "2026-12-03T09:17:20.357470+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 30883.0,
         "kind": "catch_up"
       },
       "fire_claim": null,
@@ -341,15 +341,15 @@
       "schedule_display": "every 2m",
       "repeat": {
         "times": null,
-        "completed": 22335
+        "completed": 22350
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-03T11:38:26.059951+08:00",
-      "next_run_at": "2026-12-03T08:32:33.541115+08:00",
-      "last_run_at": "2026-12-03T08:30:33.541115+08:00",
+      "next_run_at": "2026-12-03T17:54:08.227336+08:00",
+      "last_run_at": "2026-12-03T17:52:08.227336+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -359,9 +359,9 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:58:31.868957+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48707.6,
+        "scheduled_at": "2026-12-03T09:14:24.183288+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 31059.1,
         "kind": "catch_up"
       },
       "fire_claim": null,
@@ -391,15 +391,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 11401
+        "completed": 11409
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-03T18:04:12.550017+08:00",
-      "next_run_at": "2026-12-03T08:35:26.102293+08:00",
-      "last_run_at": "2026-12-03T08:30:26.102293+08:00",
+      "next_run_at": "2026-12-03T17:57:06.911086+08:00",
+      "last_run_at": "2026-12-03T17:52:06.911086+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -409,9 +409,9 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:58:34.029052+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48705.4,
+        "scheduled_at": "2026-12-03T09:17:20.933112+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 30882.4,
         "kind": "catch_up"
       },
       "fire_claim": null,
@@ -531,15 +531,15 @@
       "schedule_display": "*/2 * * * *",
       "repeat": {
         "times": null,
-        "completed": 27508
+        "completed": 27531
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-13T19:05:53.539204+08:00",
-      "next_run_at": "2026-12-03T08:32:00+08:00",
-      "last_run_at": "2026-12-03T08:30:26.300403+08:00",
+      "next_run_at": "2026-12-03T17:54:00+08:00",
+      "last_run_at": "2026-12-03T17:52:07.015552+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -557,9 +557,9 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:58:00+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48739.4,
+        "scheduled_at": "2026-12-03T09:16:00+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 30963.3,
         "kind": "catch_up"
       },
       "fire_claim": null,
@@ -589,15 +589,15 @@
       "schedule_display": "every 3m",
       "repeat": {
         "times": null,
-        "completed": 13827
+        "completed": 13839
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-13T23:16:23.897064+08:00",
-      "next_run_at": "2026-12-03T08:33:25.523484+08:00",
-      "last_run_at": "2026-12-03T08:30:25.523484+08:00",
+      "next_run_at": "2026-12-03T17:55:06.839773+08:00",
+      "last_run_at": "2026-12-03T17:52:06.839773+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -614,9 +614,9 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:58:27.392360+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48712.0,
+        "scheduled_at": "2026-12-03T09:17:19.599563+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 30883.7,
         "kind": "catch_up"
       },
       "fire_claim": null,
@@ -646,15 +646,15 @@
       "schedule_display": "*/1 * * * *",
       "repeat": {
         "times": null,
-        "completed": 53522
+        "completed": 53567
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-15T16:46:49.518525+08:00",
-      "next_run_at": "2026-12-03T08:31:00+08:00",
-      "last_run_at": "2026-12-03T08:30:26.536518+08:00",
+      "next_run_at": "2026-12-03T17:53:00+08:00",
+      "last_run_at": "2026-12-03T17:52:06.584415+08:00",
       "last_status": "error",
       "last_error": "Script not found: C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\feishu_poll_daemon.py --once. Cron scripts are looked up only in this profile's folder (C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts); if the job was copied from another profile, copy the script there too, or edit the job with `hermes cron edit`.",
       "last_delivery_error": null,
@@ -671,15 +671,15 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:57:00+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48799.4,
+        "scheduled_at": "2026-12-03T09:15:00+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 31023.3,
         "kind": "catch_up"
       },
       "fire_claim": null,
-      "failure_streak": 30322,
+      "failure_streak": 30367,
       "last_failure": {
-        "at": "2026-12-03T08:30:26.536518+08:00",
+        "at": "2026-12-03T17:52:06.584415+08:00",
         "detail": "Script not found: C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\feishu_poll_daemon.py --once. Cron scripts are looked up only in this profile's folder (C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts); if the job was copied from another profile, copy the script there too, or edit the job with `hermes cron edit`."
       }
     },
@@ -703,15 +703,15 @@
       "schedule_display": "every 2m",
       "repeat": {
         "times": null,
-        "completed": 17968
+        "completed": 17983
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-15T22:53:28.139087+08:00",
-      "next_run_at": "2026-12-03T08:32:39.084108+08:00",
-      "last_run_at": "2026-12-03T08:30:39.084108+08:00",
+      "next_run_at": "2026-12-03T17:54:21.376804+08:00",
+      "last_run_at": "2026-12-03T17:52:21.376804+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -726,9 +726,9 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T18:56:30.052265+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 48829.4,
+        "scheduled_at": "2026-12-03T09:14:22.980808+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 31060.4,
         "kind": "catch_up"
       },
       "fire_claim": null,
@@ -758,15 +758,15 @@
       "schedule_display": "0 */2 * * *",
       "repeat": {
         "times": null,
-        "completed": 476
+        "completed": 477
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-16T10:38:19.627289+08:00",
-      "next_run_at": "2026-12-03T10:00:00+08:00",
-      "last_run_at": "2026-12-02T18:00:57.867583+08:00",
+      "next_run_at": "2026-12-03T18:00:00+08:00",
+      "last_run_at": "2026-12-03T08:32:54.995339+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -781,14 +781,14 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T20:00:00+08:00",
-        "dispatched_at": "2026-12-03T08:30:19.433388+08:00",
-        "lateness_seconds": 45019.4,
+        "scheduled_at": "2026-12-03T10:00:00+08:00",
+        "dispatched_at": "2026-12-03T17:52:03.331336+08:00",
+        "lateness_seconds": 28323.3,
         "kind": "catch_up"
       },
       "fire_claim": {
-        "at": "2026-12-03T08:30:25.095255+08:00",
-        "by": "PS2022MIXSNJQO:17180:1bddacdc96894394b440acb90d20bce9"
+        "at": "2026-12-03T17:52:05.224168+08:00",
+        "by": "PS2022MIXSNJQO:16328:8cf88bff6cb9420bb92093d9cb1b31a5"
       },
       "failure_streak": 0
     },
@@ -819,7 +819,7 @@
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-19T20:17:51.731658+08:00",
-      "next_run_at": "2026-12-03T09:00:00+08:00",
+      "next_run_at": "2026-12-04T09:00:00+08:00",
       "last_run_at": "2026-12-02T09:58:04.490027+08:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os, runpy, site, sys;site.addsitedir('C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\hermes\\\\installs\\\\902a4fe5d10abbac\\\\environments\\\\9c06ac7c16584d92b7d28132dc51cd4b\\\\venv\\\\Lib\\\\site-packages');script = sys.argv[1];sys.argv = [script] + sys.argv[2:];sys.path.insert(0, os.path.dirname(os.path.abspath(script)));runpy.run_path(script, run_name='__main__')\n                                                                                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 214, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 141, in main\n    data = json.loads(DATA_FILE.read_text('utf-8'))\n                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Admin\\\\Desktop\\\\Working\\\\富通CRM_公海客户_全量.json'\nstdout:\n============================================================\nBLIIOT 拟人邮件发送 v4.1 | 2026-12-02 09:00\n============================================================\n今日已发: 0/50 | 剩余: 50\n⏳ 随机延迟 57分34秒后开始发送（模拟真人操作时间）\n📂 加载客户数据...",
@@ -837,12 +837,15 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T09:00:00+08:00",
-        "dispatched_at": "2026-12-02T09:00:29.341248+08:00",
-        "lateness_seconds": 29.3,
+        "scheduled_at": "2026-12-03T09:00:00+08:00",
+        "dispatched_at": "2026-12-03T09:00:18.856120+08:00",
+        "lateness_seconds": 18.9,
         "kind": "on_time"
       },
-      "fire_claim": null,
+      "fire_claim": {
+        "at": "2026-12-03T09:14:21.183758+08:00",
+        "by": "PS2022MIXSNJQO:17180:3631de3731074ad68e69b2367f474122"
+      },
       "failure_streak": 41,
       "last_failure": {
         "at": "2026-12-02T09:58:04.490027+08:00",
@@ -990,5 +993,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-03T08:30:39.086564+08:00"
+  "updated_at": "2026-12-03T17:52:21.380016+08:00"
 }
