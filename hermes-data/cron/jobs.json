@@ -130,15 +130,15 @@
       "schedule_display": "every 2m",
       "repeat": {
         "times": null,
-        "completed": 26071
+        "completed": 26099
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-05-29T09:19:50.549500+08:00",
-      "next_run_at": "2026-12-17T08:37:44.640383+08:00",
-      "last_run_at": "2026-12-17T08:35:44.640383+08:00",
+      "next_run_at": "2026-12-17T10:02:44.578157+08:00",
+      "last_run_at": "2026-12-17T10:00:44.578157+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -148,10 +148,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:41.877171+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49500.2,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T09:59:43.500506+08:00",
+        "dispatched_at": "2026-12-17T10:00:42.723150+08:00",
+        "lateness_seconds": 59.2,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -180,15 +180,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 13043
+        "completed": 13057
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-02T09:50:40.645932+08:00",
-      "next_run_at": "2026-12-17T08:40:45.881465+08:00",
-      "last_run_at": "2026-12-17T08:35:45.881465+08:00",
+      "next_run_at": "2026-12-17T10:04:43.760116+08:00",
+      "last_run_at": "2026-12-17T09:59:43.760116+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -198,10 +198,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:42.372991+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49499.7,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T09:58:43.566719+08:00",
+        "dispatched_at": "2026-12-17T09:59:42.730620+08:00",
+        "lateness_seconds": 59.2,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -230,15 +230,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 12607
+        "completed": 12621
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-02T22:55:22.564303+08:00",
-      "next_run_at": "2026-12-17T08:40:44.872329+08:00",
-      "last_run_at": "2026-12-17T08:35:44.872329+08:00",
+      "next_run_at": "2026-12-17T10:04:44.357597+08:00",
+      "last_run_at": "2026-12-17T09:59:44.357597+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -255,10 +255,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:42.414269+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49499.7,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T09:58:44.034630+08:00",
+        "dispatched_at": "2026-12-17T09:59:42.730620+08:00",
+        "lateness_seconds": 58.7,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -341,15 +341,15 @@
       "schedule_display": "every 2m",
       "repeat": {
         "times": null,
-        "completed": 24168
+        "completed": 24196
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-03T11:38:26.059951+08:00",
-      "next_run_at": "2026-12-17T08:37:51.021324+08:00",
-      "last_run_at": "2026-12-17T08:35:51.021324+08:00",
+      "next_run_at": "2026-12-17T10:02:48.154692+08:00",
+      "last_run_at": "2026-12-17T10:00:48.154692+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -359,10 +359,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:45.882803+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49496.2,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T09:59:46.847735+08:00",
+        "dispatched_at": "2026-12-17T10:00:42.723150+08:00",
+        "lateness_seconds": 55.9,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -391,15 +391,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 12322
+        "completed": 12336
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-03T18:04:12.550017+08:00",
-      "next_run_at": "2026-12-17T08:40:45.655282+08:00",
-      "last_run_at": "2026-12-17T08:35:45.655282+08:00",
+      "next_run_at": "2026-12-17T10:04:45.267700+08:00",
+      "last_run_at": "2026-12-17T09:59:45.267700+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -409,10 +409,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:47.972366+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49494.1,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T09:58:44.936939+08:00",
+        "dispatched_at": "2026-12-17T09:59:42.730620+08:00",
+        "lateness_seconds": 57.8,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -531,15 +531,15 @@
       "schedule_display": "*/2 * * * *",
       "repeat": {
         "times": null,
-        "completed": 30260
+        "completed": 30302
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-13T19:05:53.539204+08:00",
-      "next_run_at": "2026-12-17T08:36:00+08:00",
-      "last_run_at": "2026-12-17T08:35:47.021253+08:00",
+      "next_run_at": "2026-12-17T10:02:00+08:00",
+      "last_run_at": "2026-12-17T10:00:45.147556+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -557,10 +557,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:00+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49542.1,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T10:00:00+08:00",
+        "dispatched_at": "2026-12-17T10:00:42.723150+08:00",
+        "lateness_seconds": 42.7,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -589,15 +589,15 @@
       "schedule_display": "every 3m",
       "repeat": {
         "times": null,
-        "completed": 15205
+        "completed": 15226
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-13T23:16:23.897064+08:00",
-      "next_run_at": "2026-12-17T08:38:45.302177+08:00",
-      "last_run_at": "2026-12-17T08:35:45.302177+08:00",
+      "next_run_at": "2026-12-17T10:02:44.278899+08:00",
+      "last_run_at": "2026-12-17T09:59:44.278899+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -614,10 +614,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:41.910979+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49500.2,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T09:58:43.616447+08:00",
+        "dispatched_at": "2026-12-17T09:59:42.730620+08:00",
+        "lateness_seconds": 59.1,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -646,15 +646,15 @@
       "schedule_display": "*/1 * * * *",
       "repeat": {
         "times": null,
-        "completed": 58997
+        "completed": 59081
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-15T16:46:49.518525+08:00",
-      "next_run_at": "2026-12-17T08:36:00+08:00",
-      "last_run_at": "2026-12-17T08:35:44.927227+08:00",
+      "next_run_at": "2026-12-17T10:01:00+08:00",
+      "last_run_at": "2026-12-17T10:00:44.742783+08:00",
       "last_status": "error",
       "last_error": "Script not found: C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\feishu_poll_daemon.py --once. Cron scripts are looked up only in this profile's folder (C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts); if the job was copied from another profile, copy the script there too, or edit the job with `hermes cron edit`.",
       "last_delivery_error": null,
@@ -671,15 +671,15 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:00+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49542.1,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T10:00:00+08:00",
+        "dispatched_at": "2026-12-17T10:00:42.723150+08:00",
+        "lateness_seconds": 42.7,
+        "kind": "on_time"
       },
       "fire_claim": null,
-      "failure_streak": 35797,
+      "failure_streak": 35881,
       "last_failure": {
-        "at": "2026-12-17T08:35:44.927227+08:00",
+        "at": "2026-12-17T10:00:44.742783+08:00",
         "detail": "Script not found: C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\feishu_poll_daemon.py --once. Cron scripts are looked up only in this profile's folder (C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts); if the job was copied from another profile, copy the script there too, or edit the job with `hermes cron edit`."
       }
     },
@@ -703,15 +703,15 @@
       "schedule_display": "every 2m",
       "repeat": {
         "times": null,
-        "completed": 19797
+        "completed": 19824
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-15T22:53:28.139087+08:00",
-      "next_run_at": "2026-12-17T08:37:55.859048+08:00",
-      "last_run_at": "2026-12-17T08:35:55.859048+08:00",
+      "next_run_at": "2026-12-17T10:02:47.919101+08:00",
+      "last_run_at": "2026-12-17T10:00:47.919101+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -726,10 +726,10 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T18:50:45.990084+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 49496.1,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T09:59:46.118254+08:00",
+        "dispatched_at": "2026-12-17T10:00:42.723150+08:00",
+        "lateness_seconds": 56.6,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "failure_streak": 0,
@@ -758,15 +758,15 @@
       "schedule_display": "0 */2 * * *",
       "repeat": {
         "times": null,
-        "completed": 533
+        "completed": 534
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-16T10:38:19.627289+08:00",
-      "next_run_at": "2026-12-17T10:00:00+08:00",
-      "last_run_at": "2026-12-16T18:01:17.643647+08:00",
+      "next_run_at": "2026-12-17T12:00:00+08:00",
+      "last_run_at": "2026-12-17T08:41:17.174930+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -781,14 +781,14 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T20:00:00+08:00",
-        "dispatched_at": "2026-12-17T08:35:42.087455+08:00",
-        "lateness_seconds": 45342.1,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-17T10:00:00+08:00",
+        "dispatched_at": "2026-12-17T10:00:42.723150+08:00",
+        "lateness_seconds": 42.7,
+        "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-17T08:35:43.692670+08:00",
-        "by": "PS2022MIXSNJQO:18356:7689f2bafc1b4e77baff88707d708055"
+        "at": "2026-12-17T10:00:44.400767+08:00",
+        "by": "PS2022MIXSNJQO:18356:4dcde674e34544548b8983537c15c388"
       },
       "failure_streak": 0
     },
@@ -812,17 +812,17 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 67
+        "completed": 68
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-19T20:17:51.731658+08:00",
-      "next_run_at": "2026-12-17T09:00:00+08:00",
-      "last_run_at": "2026-12-16T09:05:15.066242+08:00",
+      "next_run_at": "2026-12-18T09:00:00+08:00",
+      "last_run_at": "2026-12-17T09:11:01.997125+08:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os, runpy, site, sys;site.addsitedir('C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\hermes\\\\installs\\\\902a4fe5d10abbac\\\\environments\\\\9c06ac7c16584d92b7d28132dc51cd4b\\\\venv\\\\Lib\\\\site-packages');script = sys.argv[1];sys.argv = [script] + sys.argv[2:];sys.path.insert(0, os.path.dirname(os.path.abspath(script)));runpy.run_path(script, run_name='__main__')\n                                                                                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 214, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 141, in main\n    data = json.loads(DATA_FILE.read_text('utf-8'))\n                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Admin\\\\Desktop\\\\Working\\\\富通CRM_公海客户_全量.json'\nstdout:\n============================================================\nBLIIOT 拟人邮件发送 v4.1 | 2026-12-16 09:00\n============================================================\n今日已发: 0/50 | 剩余: 50\n⏳ 随机延迟 5分13秒后开始发送（模拟真人操作时间）\n📂 加载客户数据...",
+      "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os, runpy, site, sys;site.addsitedir('C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\hermes\\\\installs\\\\902a4fe5d10abbac\\\\environments\\\\9c06ac7c16584d92b7d28132dc51cd4b\\\\venv\\\\Lib\\\\site-packages');script = sys.argv[1];sys.argv = [script] + sys.argv[2:];sys.path.insert(0, os.path.dirname(os.path.abspath(script)));runpy.run_path(script, run_name='__main__')\n                                                                                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 214, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 141, in main\n    data = json.loads(DATA_FILE.read_text('utf-8'))\n                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Admin\\\\Desktop\\\\Working\\\\富通CRM_公海客户_全量.json'\nstdout:\n============================================================\nBLIIOT 拟人邮件发送 v4.1 | 2026-12-17 09:00\n============================================================\n今日已发: 0/50 | 剩余: 50\n⏳ 随机延迟 10分18秒后开始发送（模拟真人操作时间）\n📂 加载客户数据...",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": {
@@ -837,16 +837,16 @@
       "workdir": null,
       "profile": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T09:00:00+08:00",
-        "dispatched_at": "2026-12-16T09:00:01.133418+08:00",
-        "lateness_seconds": 1.1,
+        "scheduled_at": "2026-12-17T09:00:00+08:00",
+        "dispatched_at": "2026-12-17T09:00:42.709474+08:00",
+        "lateness_seconds": 42.7,
         "kind": "on_time"
       },
       "fire_claim": null,
-      "failure_streak": 49,
+      "failure_streak": 50,
       "last_failure": {
-        "at": "2026-12-16T09:05:15.066242+08:00",
-        "detail": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os, runpy, site, sys;site.addsitedir('C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\hermes\\\\installs\\\\902a4fe5d10abbac\\\\environments\\\\9c06ac7c16584d92b7d28132dc51cd4b\\\\venv\\\\Lib\\\\site-packages');script = sys.argv[1];sys.argv = [script] + sys.argv[2:];sys.path.insert(0, os.path.dirname(os.path.abspath(script)));runpy.run_path(script, run_name='__main__')\n                                                                                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 214, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 141, in main\n    data = json.loads(DATA_FILE.read_text('utf-8'))\n                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Admin\\\\Desktop\\\\Working\\\\富通CRM_公海客户_全量.json'\nstdout:\n============================================================\nBLIIOT 拟人邮件发送 v4.1 | 2026-12-16 09:00\n============================================================\n今日已发: 0/50 | 剩余: 50\n⏳ 随机延迟 5分13秒后开始发送（模拟真人操作时间）\n📂 加载客户数据..."
+        "at": "2026-12-17T09:11:01.997125+08:00",
+        "detail": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os, runpy, site, sys;site.addsitedir('C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\hermes\\\\installs\\\\902a4fe5d10abbac\\\\environments\\\\9c06ac7c16584d92b7d28132dc51cd4b\\\\venv\\\\Lib\\\\site-packages');script = sys.argv[1];sys.argv = [script] + sys.argv[2:];sys.path.insert(0, os.path.dirname(os.path.abspath(script)));runpy.run_path(script, run_name='__main__')\n                                                                                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 214, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\scripts\\daily_email_v4.py\", line 141, in main\n    data = json.loads(DATA_FILE.read_text('utf-8'))\n                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Admin\\AppData\\Local\\hermes\\tools\\python-3.14.7+202****0901-win32-x64\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Admin\\\\Desktop\\\\Working\\\\富通CRM_公海客户_全量.json'\nstdout:\n============================================================\nBLIIOT 拟人邮件发送 v4.1 | 2026-12-17 09:00\n============================================================\n今日已发: 0/50 | 剩余: 50\n⏳ 随机延迟 10分18秒后开始发送（模拟真人操作时间）\n📂 加载客户数据..."
       }
     },
     {
@@ -990,5 +990,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-17T08:35:55.861736+08:00"
+  "updated_at": "2026-12-17T10:00:48.156990+08:00"
 }
