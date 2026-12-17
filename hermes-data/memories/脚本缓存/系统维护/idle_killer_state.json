@@ -4,63 +4,19 @@
     "idle": 115
   },
   "4_system": {
-    "ts": 1797415062,
+    "ts": 1797467743,
     "idle": 0
   },
   "188_secure system": {
     "ts": 1780886916,
     "idle": 115
   },
-  "764_smss.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
   "232_registry": {
     "ts": 1797389162,
     "idle": 115
   },
-  "860_csrss.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1140_winlogon.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1368_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2196_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2912_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2944_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4772_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5664_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1068_wininit.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1080_csrss.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
   "1316_services.exe": {
-    "ts": 1797415062,
+    "ts": 1797467743,
     "idle": 0
   },
   "1324_lsaiso.exe": {
@@ -68,1027 +24,1563 @@
     "idle": 115
   },
   "1344_lsass.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1496_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1524_wudfhost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "1560_fontdrvhost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1568_fontdrvhost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1652_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1708_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1832_dwm.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1968_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "1976_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2004_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "996_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "748_svchost.exe": {
-    "ts": 1797415062,
+    "ts": 1797467743,
     "idle": 0
   },
   "1416_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2052_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2060_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2132_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2148_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2272_intelcphdcpsvc.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "2280_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2292_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2472_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2580_intelcphecisvc.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "2856_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2920_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2928_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2936_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2236_memory compression": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "2740_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3144_igfxcuiservice.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "3252_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3312_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3332_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3436_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3488_dashost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "3576_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3660_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3680_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3696_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3784_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3996_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4004_svchost.exe": {
-    "ts": 1797415062,
+    "ts": 1797467743,
     "idle": 0
   },
   "4068_svchost.exe": {
-    "ts": 1797415062,
+    "ts": 1797467743,
     "idle": 0
-  },
-  "4088_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4180_spoolsv.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4244_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4288_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4356_audiodg.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "4408_listary.service.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "4600_dashost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "4720_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4836_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4272_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5140_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5368_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5592_clash-verge-service.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5600_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5612_oneapp.igcc.winservice.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5620_alibabaprotect.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5632_lisfservice.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5640_imgviewersvr.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5648_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5688_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5696_jhi_service.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5704_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5712_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5720_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5728_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5736_upservice.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5752_wslservice.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5764_msmpeng.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5776_seeklocal.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5800_wmiregistrationservice.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5828_mpdefendercoreservice.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5844_kis_service.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "5852_todesk.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "6044_logi_lamparray_service.exe": {
-    "ts": 1797407502,
-    "idle": 115
   },
   "6232_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "6420_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "6460_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "6480_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "6924_locator.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "8344_dllhost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "8728_wmiapsrv.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "8980_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "8832_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2744_mspcmanagerservice.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "8944_codex-windows-sandbox-service.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "9108_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "8772_sihost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4340_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "8896_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "9264_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "9388_taskhostw.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "9480_svchost.exe": {
-    "ts": 1797415062,
+    "ts": 1797467743,
     "idle": 0
   },
   "10056_svchost.exe": {
-    "ts": 1797415062,
+    "ts": 1797467743,
     "idle": 0
   },
-  "10208_explorer.exe": {
-    "ts": 1797415062,
+  "760_smss.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "10328_svchost.exe": {
-    "ts": 1797415062,
+  "852_csrss.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "10572_lenovointernetsoftwareframework.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "10728_aggregatorhost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "10828_searchindexer.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "10944_svchost.exe": {
-    "ts": 1797415062,
+  "1064_wininit.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "5548_svchost.exe": {
-    "ts": 1797415062,
+  "1076_csrss.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "7632_svchost.exe": {
-    "ts": 1797415062,
+  "1144_winlogon.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "10908_svchost.exe": {
-    "ts": 1797415062,
+  "1500_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "11980_widgets.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "12128_runtimebroker.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "12168_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "12572_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "14276_metasequoiaimeserver.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "14524_ctfmon.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "14680_defenderaiplatformhost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "15020_nissrv.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "15128_chsime.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "15500_cua-driver.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "12884_conhost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "17204_verge-mihomo.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "17228_conhost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "11872_securityhealthsystray.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4908_securityhealthservice.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "16064_wxwork.exe": {
-    "ts": 1797415062,
-    "idle": 55
-  },
-  "7180_python.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4016_conhost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "10340_weixin.exe": {
-    "ts": 1797415062,
+  "1520_wudfhost.exe": {
+    "ts": 1797467743,
     "idle": 5
   },
-  "22400_searchfilterhost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "21536_searchfilterhost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "17576_searchfilterhost.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "24420_svchost.exe": {
-    "ts": 1797415062,
+  "1564_fontdrvhost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "24268_svchost.exe": {
-    "ts": 1797415062,
+  "1572_fontdrvhost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "5560_svchost.exe": {
-    "ts": 1797415062,
+  "1664_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "19852_svchost.exe": {
-    "ts": 1797415062,
+  "1712_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "24896_svchost.exe": {
-    "ts": 1797415062,
+  "1836_dwm.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "25060_svchost.exe": {
-    "ts": 1797415062,
+  "1980_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "25068_mousocoreworker.exe": {
-    "ts": 1797407502,
-    "idle": 115
-  },
-  "25152_svchost.exe": {
-    "ts": 1797415062,
+  "1988_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "25252_svchost.exe": {
-    "ts": 1797415062,
+  "1996_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "25556_svchost.exe": {
-    "ts": 1797415062,
+  "2040_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "24728_svchost.exe": {
-    "ts": 1797415062,
+  "744_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "26112_cloudmusic.exe": {
-    "ts": 1797415062,
+  "1364_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "26296_python.exe": {
-    "ts": 1797415062,
+  "1404_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "26304_conhost.exe": {
-    "ts": 1797415062,
+  "1188_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "26324_python.exe": {
-    "ts": 1797415062,
+  "1680_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "26356_conhost.exe": {
-    "ts": 1797415062,
+  "2176_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "26364_python.exe": {
-    "ts": 1797415062,
+  "2184_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "26404_python.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "26600_cloudmusic.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "24504_cloudmusic.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "25816_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "23584_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "26092_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "22816_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "26124_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "3380_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5288_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "11148_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "27120_cloudmusic.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "27520_cloudmusic.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "27060_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "27416_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "28936_python.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "28976_python.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "33208_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "24312_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "9576_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4104_searchfilterhost.exe": {
-    "ts": 1797408222,
-    "idle": 115
-  },
-  "34384_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "32776_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "13056_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "29388_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "11920_searchprotocolhost.exe": {
-    "ts": 1797411822,
-    "idle": 115
-  },
-  "708_searchfilterhost.exe": {
-    "ts": 1797412902,
-    "idle": 115
-  },
-  "31216_shellhost.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "26960_upsecurityinput.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "32680_searchhost.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "12040_startmenuexperiencehost.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "34604_msedgewebview2.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "8568_msedgewebview2.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "13820_msedgewebview2.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "24632_msedgewebview2.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "18132_msedgewebview2.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "14152_msedgewebview2.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "13420_todesk.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "24868_textinputhost.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "12192_msedgewebview2.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "34036_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "5136_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "13968_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "14724_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "15976_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "16100_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "14828_wemailnode.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "13864_flutterplugins.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "20260_wemail.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "18328_crashpad_handler.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "3532_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "20144_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "2352_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "35404_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "19220_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "17492_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "20068_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "4788_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "30820_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "36404_weixin.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "11000_weixin.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "16144_weixin.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "3476_weixin.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "13388_wxdrive.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "21312_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "36212_cmd.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "5516_conhost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "11840_extension-host.exe": {
-    "ts": 1797415062,
-    "idle": 100
-  },
-  "23256_shellexperiencehost.exe": {
-    "ts": 1797415062,
-    "idle": 95
-  },
-  "23216_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "15632_tsvncache.exe": {
-    "ts": 1797415062,
-    "idle": 95
-  },
-  "17260_alibabaprotectui.exe": {
-    "ts": 1797415062,
-    "idle": 95
-  },
-  "32136_wechatocr.exe": {
-    "ts": 1797415062,
-    "idle": 85
-  },
-  "29848_runtimebroker.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "2176_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 75
-  },
-  "26672_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 75
-  },
-  "16732_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 75
-  },
-  "23120_wechatappex.exe": {
-    "ts": 1797415062,
-    "idle": 75
-  },
-  "30408_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "4660_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "8652_wpscloudsvr.exe": {
-    "ts": 1797415062,
-    "idle": 70
-  },
-  "21200_wps.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "22880_wps.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "33312_promecefpluginhost.exe": {
-    "ts": 1797415062,
-    "idle": 70
-  },
-  "16464_promecefpluginhost.exe": {
-    "ts": 1797415062,
-    "idle": 70
-  },
-  "29512_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "31544_wps.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "28656_et.exe": {
-    "ts": 1797415062,
-    "idle": 60
-  },
-  "30296_dllhost.exe": {
-    "ts": 1797415062,
-    "idle": 60
-  },
-  "18816_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 60
-  },
-  "7144_wps.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "27476_wps.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "17724_snippingtool.exe": {
-    "ts": 1797415062,
-    "idle": 55
-  },
-  "11520_chrome.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "6820_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 40
-  },
-  "8716_wxworkweb.exe": {
-    "ts": 1797415062,
-    "idle": 40
-  },
-  "32280_monotificationux.exe": {
-    "ts": 1797415062,
-    "idle": 20
-  },
-  "12600_wwbizsrv.exe": {
-    "ts": 1797415062,
-    "idle": 15
-  },
-  "31224_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "8860_svchost.exe": {
-    "ts": 1797415062,
-    "idle": 0
-  },
-  "24052_wechatappex.exe": {
-    "ts": 1797415062,
+  "2192_intelcphdcpsvc.exe": {
+    "ts": 1797467743,
     "idle": 5
   },
-  "34316_backgroundtaskhost.exe": {
-    "ts": 1797415062,
+  "2200_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2220_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2380_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2504_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2512_intelcphecisvc.exe": {
+    "ts": 1797467743,
     "idle": 5
   },
-  "33548_runtimebroker.exe": {
-    "ts": 1797415062,
+  "2828_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "5012_svchost.exe": {
-    "ts": 1797415062,
+  "2924_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "19628_smartscreen.exe": {
-    "ts": 1797415062,
+  "2940_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2952_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2960_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2984_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2128_memory compression": {
+    "ts": 1797467743,
     "idle": 5
   },
-  "24352_wmiprvse.exe": {
-    "ts": 1797415062,
+  "3096_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "3180_igfxcuiservice.exe": {
+    "ts": 1797467743,
     "idle": 5
   },
-  "16656_python.exe": {
-    "ts": 1797415062,
+  "3336_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "30332_conhost.exe": {
-    "ts": 1797415062,
+  "3384_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "32756_python.exe": {
-    "ts": 1797415062,
+  "3396_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "23064_conhost.exe": {
-    "ts": 1797415062,
+  "3468_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "28040_python.exe": {
-    "ts": 1797415062,
+  "3636_svchost.exe": {
+    "ts": 1797467743,
     "idle": 0
   },
-  "31780_conhost.exe": {
-    "ts": 1797415062,
+  "3644_dashost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "3744_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "3764_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "3796_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "3840_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4076_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "3812_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4112_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4216_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4268_spoolsv.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4368_audiodg.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "4412_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4480_listary.service.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "4488_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4572_dashost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "4804_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4820_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4952_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5064_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5156_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5388_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5396_clash-verge-service.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5408_alibabaprotect.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5424_oneapp.igcc.winservice.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5432_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5440_lisfservice.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5448_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5456_imgviewersvr.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5464_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5472_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5480_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5492_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5516_upservice.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5524_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5536_wslservice.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5544_wmiregistrationservice.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5556_jhi_service.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5572_seeklocal.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5592_wwbizsrv.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5604_msmpeng.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5616_kis_service.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5652_todesk.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5700_mpdefendercoreservice.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5752_logi_lamparray_service.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "6104_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "6284_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "6316_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "6448_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "6944_locator.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "7804_wmiprvse.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "7888_dllhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "4748_wmiapsrv.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8072_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5224_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5004_mspcmanagerservice.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5000_codex-windows-sandbox-service.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8300_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "8312_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "8456_sihost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "8580_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "8656_igfxem.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8708_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "8756_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "8928_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "8948_upsecurityinput.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8996_metasequoiaimewatchdog.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "9124_taskhostw.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "9340_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "9508_explorer.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "9600_shellhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "10148_crossdeviceresume.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "9240_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5248_aggregatorhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5316_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "7248_lenovointernetsoftwareframework.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5868_crossdeviceservice.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "10336_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "10364_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "10680_searchhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "10688_startmenuexperiencehost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "11120_widgets.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "11272_runtimebroker.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "11296_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "11560_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "11676_widgetservice.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12040_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "8992_backgroundtaskhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12520_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12760_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12876_ctfmon.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "13288_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "13304_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "13344_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "13516_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "13744_todesk.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14096_metasequoiaimeserver.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14132_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "14192_chsime.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "13856_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "9040_runtimebroker.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "14388_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14436_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "14544_ngciso.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14760_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14712_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "4912_defenderaiplatformhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "15588_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "15596_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16064_nissrv.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16196_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16316_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "15364_chsime.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "13236_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16428_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16828_textinputhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17044_runtimebroker.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "17200_defendersessionhelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17320_cua-driver.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17332_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "7292_searchindexer.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17248_searchprotocolhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "1856_smartscreen.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "1880_securityhealthsystray.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "1460_securityhealthservice.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "16728_ravcpl64.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17156_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "18416_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "17944_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "17208_wxwork.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "18164_crashpad_handler.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "18356_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "17632_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "18104_trademessenger2.0.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "9488_trademessenger2.0.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "3012_trademessenger2.0.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "1412_trademessenger2.0.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17652_trademessenger2.0.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14800_trademessenger2.0.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "11548_wxworkweb.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "2888_wemailnode_x64.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "2520_wxworkweb.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "860_wxworkweb.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "18160_wxworkweb.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14220_wxworkweb.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "18516_wecom-agent.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "18536_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "18868_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "19024_wxdrive_x64.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "19144_flutterplugins.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16932_wemail.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "19204_crashpad_handler.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8152_wxworkweb.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "18952_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "1672_wxworkweb.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "3000_taskhostw.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "7164_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "18184_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "2148_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5340_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "3228_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "4324_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "11092_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5876_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5832_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5884_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "6344_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "6472_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20040_aha_doctor.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "3016_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "1860_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12580_weixin.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16440_crashpad_handler.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20656_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20780_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20800_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "21344_weixin.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "18284_weixin.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20680_weixin.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20996_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "21076_weixin.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "21664_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "21672_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22108_bingsvc.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22256_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22392_doubao.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "4756_dynamicdependencylifetimemanagershadow.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22196_pushnotificationslongrunningtask.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22744_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "21568_searchfilterhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "21164_searchfilterhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17608_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "11448_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "996_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "20504_node.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22860_uvx.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20532_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "18404_uv.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8624_uvx.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "13868_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "21116_uv.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22244_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "23496_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "2300_node.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20052_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "20496_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "20436_searchfilterhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17056_mousocoreworker.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16732_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "18856_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "9500_wmiprvse.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16624_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "23020_svchost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "23224_youdaodict.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "1480_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22756_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "21816_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "11164_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17760_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22896_youdaoeh.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "16568_youdaodesktophelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12776_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "13172_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12576_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12172_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "2096_youdaoedit.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "20688_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "3244_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8104_youdaodicthelper.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "2840_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "2948_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "3532_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "7840_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12852_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "9888_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "11904_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "22336_wechatappex.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "23512_monotificationux.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12660_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12676_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "6604_node.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "6076_node.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "9744_mcp-server-git.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "9692_mcp-server-fetch.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "9780_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "10104_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "10168_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "10360_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12392_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12476_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12020_node.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12016_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12276_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12344_node.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "11360_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "11492_node.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "17052_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "20312_node.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "11532_clash-verge.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "5864_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12884_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14508_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "14632_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "9464_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8360_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "24144_backgroundtaskhost.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "24356_verge-mihomo.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "6744_uvx.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "7700_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "13000_uv.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "6608_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4556_listary.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "24756_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "24780_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25032_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25052_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25128_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25364_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "21268_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25760_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25772_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "26160_cmd.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "26228_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "26508_listaryhookhost32.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "26532_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "26568_extension-host.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "25576_listaryhookhost64.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "26068_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "5184_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25912_mcp-server-time.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "25968_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25796_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12680_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "23364_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "28668_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "28540_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "27680_googledrivefs.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "26972_crashpad_handler.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "27368_googledrivefs.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "27492_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "27832_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "27904_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "4932_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "27924_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "27968_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "27156_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "20360_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "27444_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "27164_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "27148_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "28024_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "28452_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "3476_alibabaprotectui.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "27660_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "26328_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "24796_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12196_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "26148_youdaoocr.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "8792_cc-switch.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "26252_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12656_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "26724_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "12144_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "26848_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "7876_msedgewebview2.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "28616_git.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "1808_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "11740_git.exe": {
+    "ts": 1797467743,
+    "idle": 5
+  },
+  "24200_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "24172_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "26896_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25156_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "7548_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "22848_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "23296_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "3276_chrome.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "23808_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "7956_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "13592_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "25468_tasklist.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "3660_conhost.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "28108_python.exe": {
+    "ts": 1797467743,
+    "idle": 0
+  },
+  "12068_conhost.exe": {
+    "ts": 1797467743,
     "idle": 0
   }
 }
